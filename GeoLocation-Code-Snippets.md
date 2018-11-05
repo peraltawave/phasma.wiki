@@ -7,7 +7,9 @@ Sources:
 
 >[mySQL datatypes](https://dev.mysql.com/doc/refman/5.5/en/out-of-range-and-overflow.html) - landed on datatype `FLOAT' datatype after reading the stackOverflow article
 
->[Store coordinates in a string](https://stackoverflow.com/a/33941442) - Another perspective on storing coordinates in a string VARCHAR(35) - which rounds to seven decimal places
+>[Store coordinates in a string](https://stackoverflow.com/a/33941442) - Another perspective on storing coordinates in a string VARCHAR(35) - which rounds to seven decimal places. From source: you save resources on your server and you simply store the latitude and longitude together as a single string (VARCHAR), E.g.: "-0000.0000001,-0000.000000000000001" (35 length and if a number has more than 7 decimal digits then it gets rounded);
+
+
 
 ***
 
