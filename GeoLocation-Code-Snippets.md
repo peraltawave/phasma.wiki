@@ -3,9 +3,9 @@ Sources:
 >[stackOverflow](https://stackoverflow.com/questions/159255/what-is-the-ideal-data-type-to-use-when-storing-latitude-longitudes-in-a-mysql/25120203#25120203)
 >Use DECIMAL(8,6) for latitude (90 to -90 degrees) and DECIMAL(9,6) for longitude (180 to -180 degrees). 6 decimal places is fine for most applications. Both should be "signed" to allow for negative values.
 
->[geoLocation HTML on peraltawave.com](https://www.peraltawave.com/geo/)
+>[geoLocation HTML on peraltawave.com](https://www.peraltawave.com/geo/) >> make sure to allow location access
 
->[mySQL datatypes](https://dev.mysql.com/doc/refman/5.5/en/out-of-range-and-overflow.html)
+>[mySQL datatypes](https://dev.mysql.com/doc/refman/5.5/en/out-of-range-and-overflow.html) - landed on datatype `FLOAT' datatype after reading the stackOverflow article
 
 >
 ***
