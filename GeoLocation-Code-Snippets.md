@@ -7,7 +7,8 @@ Sources:
 
 >[mySQL datatypes](https://dev.mysql.com/doc/refman/5.5/en/out-of-range-and-overflow.html) - landed on datatype `FLOAT' datatype after reading the stackOverflow article
 
->
+>[Store coordinates in a string](https://stackoverflow.com/a/33941442) - Another perspective on storing coordinates in a string VARCHAR(35) - which rounds to seven decimal places
+
 ***
 
 `DROP DATABASE IF EXISTS devCoordinates;`
