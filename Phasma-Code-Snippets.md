@@ -1,0 +1,39 @@
+## SQL Statements to create a test db to store coordinates
+Sources:
+>[stackOverflow](https://stackoverflow.com/questions/159255/what-is-the-ideal-data-type-to-use-when-storing-latitude-longitudes-in-a-mysql/25120203#25120203)
+>Use DECIMAL(8,6) for latitude (90 to -90 degrees) and DECIMAL(9,6) for longitude (180 to -180 degrees). 6 decimal places is fine for most applications. Both should be "signed" to allow for negative values.
+
+>[geoLocation HTML on peraltawave.com](https://www.peraltawave.com/geo/)
+
+>[mySQL datatypes](https://dev.mysql.com/doc/refman/5.5/en/out-of-range-and-overflow.html)
+
+>
+***
+
+`DROP DATABASE IF EXISTS devCoordinates;`
+
+`CREATE DATABASE devCoordinates;`
+
+`USE devCoordinates;`
+
+`CREATE TABLE devCoordinatesTable(`
+
+  `record_id INT AUTO_INCREMENT NOT NULL,`
+
+  `latitude FLOAT(10,6) NOT NULL,`
+
+  `longitude FLOAT(10,6) NOT NULL,`
+
+  `primary key(record_id)`
+
+`);`
+
+`SELECT * FROM devCoordinatesTable;`
+
+`INSERT INTO devCoordinatesTable (latitude, longitude)`
+
+`VALUES `
+
+            `(32.25,-110.929614), // `
+
+            `(32.33,-110.9330661);`
