@@ -34,6 +34,6 @@ Sources:
 
 `VALUES `
 
-            `(32.25,-110.929614), // `
+    `(32.25,-110.929614), -- red garter grill in tucson`
 
-            `(32.33,-110.9330661);`
+    `(32.33,-110.9330661); -- bayhorse tavern in tucson`
