@@ -1,3 +1,7 @@
+Update:
+I decided to split this model into Animal and Person, see this issue:
+https://github.com/peraltawave/phasma/issues/25
+
 // THIS RETURNS 'FoundPet' as a module export, which we can then build posts from
 // i think
 // DONE BY MIGUEL - this defines the datatype to be used for a complete post
