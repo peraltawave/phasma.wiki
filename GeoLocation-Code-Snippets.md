@@ -13,13 +13,13 @@ Sources:
 
 ***
 
-`DROP DATABASE IF EXISTS devCoordinates;`
+`DROP DATABASE IF EXISTS petFinder_db;`
 
-`CREATE DATABASE devCoordinates;`
+`CREATE DATABASE petFinder_db;`
 
-`USE devCoordinates;`
+`USE petFinder_db;`
 
-`CREATE TABLE devCoordinatesTable(`
+`CREATE TABLE petFinder_data(`
 
   `record_id INT AUTO_INCREMENT NOT NULL,`
 
@@ -31,9 +31,9 @@ Sources:
 
 `);`
 
-`SELECT * FROM devCoordinatesTable;`
+`SELECT * FROM petFinder_data;`
 
-`INSERT INTO devCoordinatesTable (latitude, longitude)`
+`INSERT INTO petFinder_data(latitude, longitude)`
 
 `VALUES `
 
